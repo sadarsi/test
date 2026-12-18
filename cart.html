@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Корзина и оформление заказа — «Премио», Перовская, 68Б</title>
+  <meta name="description" content="Корзина «Премио»: проверьте состав заказа из работ и запчастей, оставьте контакты — заказ уйдёт мастеру для подтверждения стоимости и времени.">
+  <meta name="theme-color" content="#0E1114">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <header class="site-header">
+    <div class="topbar">
+      <div class="container topbar__inner">
+        <span class="topbar__item"><span class="ico" data-icon="pin"></span> Перовская ул., 68Б</span>
+        <span class="topbar__item"><span class="ico" data-icon="clock"></span> Ежедневно, 09:00–20:00</span>
+        <a class="topbar__item topbar__item--rating" href="https://yandex.ru/maps/-/CXduYAPN" target="_blank" rel="noopener"><span class="ico" data-icon="star"></span> 4,3 на Яндекс Картах · 708 оценок</a>
+        <a class="topbar__phone" href="tel:+79262163429">+7 (926) 216-34-29</a>
+      </div>
+    </div>
+    <div class="header">
+      <div class="container header__inner">
+        <a class="logo" href="index.html" aria-label="Премио — на главную">
+          <span class="logo__mark" aria-hidden="true">П</span>
+          <span class="logo__text"><span class="logo__name">ПРЕМИО</span><span class="logo__sub">автотехцентр · запчасти · мойка</span></span>
+        </a>
+        <nav class="nav" aria-label="Основная навигация">
+          <a class="nav__link" href="index.html">Главная</a>
+          <a class="nav__link" href="prices.html">Услуги и товары</a>
+          <a class="nav__link" href="booking.html">Запись на осмотр</a>
+        </nav>
+        <div class="header__actions">
+          <a class="header__phone" href="tel:+79262163429" aria-label="Позвонить: +7 (926) 216-34-29"><span class="ico" data-icon="phone"></span><span>+7 (926) 216-34-29</span></a>
+          <a class="cart-link is-active" href="cart.html" aria-label="Корзина" aria-current="page">
+            <span class="ico" data-icon="cart"></span>
+            <span class="cart-link__label">Корзина</span>
+            <span class="cart-link__count" data-cart-count hidden>0</span>
+          </a>
+          <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu" data-menu-open><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="drawer" id="mobile-menu" data-drawer aria-hidden="true">
+    <div class="drawer__overlay" data-menu-close></div>
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Меню сайта">
+      <div class="drawer__head">
+        <a class="logo" href="index.html" aria-label="Премио — на главную">
+          <span class="logo__mark" aria-hidden="true">П</span>
+          <span class="logo__text"><span class="logo__name">ПРЕМИО</span></span>
+        </a>
+        <button class="drawer__close" type="button" data-menu-close aria-label="Закрыть меню"><span class="ico" data-icon="close"></span></button>
+      </div>
+      <nav class="drawer__nav" aria-label="Мобильная навигация">
+        <a href="index.html">Главная <span class="ico" data-icon="arrow-right"></span></a>
+        <a href="prices.html">Услуги и товары <span class="ico" data-icon="arrow-right"></span></a>
+        <a href="booking.html">Запись на осмотр <span class="ico" data-icon="arrow-right"></span></a>
+        <a class="is-active" href="cart.html" aria-current="page">Корзина <span class="ico" data-icon="cart"></span></a>
+      </nav>
+      <div class="drawer__contacts">
+        <a href="tel:+79262163429"><span class="ico" data-icon="phone"></span>+7 (926) 216-34-29</a>
+        <a href="https://wa.me/79262163429" target="_blank" rel="noopener"><span class="ico" data-icon="chat"></span>WhatsApp</a>
+        <a href="https://t.me/+79262163429" target="_blank" rel="noopener"><span class="ico" data-icon="send"></span>Telegram</a>
+        <p class="drawer__meta">Перовская ул., 68Б, 1 этаж<br>Ежедневно, 09:00–20:00</p>
+      </div>
+      <div class="drawer__actions">
+        <a class="btn btn--primary btn--block" href="booking.html">Записаться на осмотр</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="page-hero__crumbs" aria-label="Хлебные крошки">
+          <a href="index.html">Главная</a><span class="ico" data-icon="chevron"></span><a href="prices.html">Услуги и товары</a><span class="ico" data-icon="chevron"></span><span aria-current="page">Корзина</span>
+        </nav>
+        <div class="page-hero__grid">
+          <div>
+            <p class="eyebrow">Заказ</p>
+            <h1>Корзина</h1>
+            <p class="page-hero__desc">Работы и товары, которые вы выбрали. Проверьте состав, оставьте контакты — заказ уйдёт мастеру, а мы свяжемся с вами, чтобы подтвердить стоимость и время.</p>
+          </div>
+          <aside class="page-hero__aside">
+            <strong>Сумма ориентировочная</strong>
+            <span>В корзине — стартовые цены. Точную стоимость мастер назовёт после осмотра автомобиля и согласует с вами до начала работ.</span>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-label="Корзина">
+      <div class="container">
+        <div class="notice" data-fallback-note hidden style="margin-bottom:24px"></div>
+
+        <!-- Пустая корзина -->
+        <div class="empty" data-cart-empty hidden>
+          <div class="empty__icon"><span class="ico" data-icon="cart"></span></div>
+          <h2>В корзине пока пусто</h2>
+          <p>Добавьте нужные работы и запчасти из каталога — мы посчитаем ориентировочную сумму и передадим заказ мастеру.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+            <a class="btn btn--primary" href="prices.html">Перейти в каталог <span class="ico" data-icon="arrow-right"></span></a>
+            <a class="btn btn--ghost" href="booking.html">Записаться на осмотр</a>
+          </div>
+        </div>
+
+        <!-- Корзина с позициями -->
+        <div class="cart-layout" data-cart-layout hidden>
+          <div class="cart-main">
+            <div class="cart-items" data-cart-items></div>
+            <div class="cart-main__foot">
+              <a class="link-arrow" href="prices.html"><span class="ico" data-icon="arrow-left"></span>Добавить ещё из каталога</a>
+              <button class="btn btn--quiet btn--sm" type="button" data-clear-cart><span class="ico" data-icon="trash"></span>Очистить корзину</button>
+            </div>
+            <div class="notice" style="margin-top:20px">
+              <span class="ico" data-icon="info"></span>
+              <div><strong>Как это работает.</strong> Заказ с сайта — это заявка, а не списание денег. Мастер проверит наличие деталей, осмотрит автомобиль, согласует итоговую сумму и время работ. Оплата — на месте: наличными, картой или переводом.</div>
+            </div>
+          </div>
+
+          <aside class="cart-aside">
+            <form class="form-card checkout" data-order-form novalidate>
+              <div class="form-card__head">
+                <div>
+                  <h2 class="form-card__title">Оформление заказа</h2>
+                  <p class="form-card__sub">Поля со звёздочкой обязательны.</p>
+                </div>
+                <span class="form-card__doc">Наряд № 068Б</span>
+              </div>
+
+              <div class="summary-block" data-order-summary></div>
+
+              <div class="form">
+                <div class="field">
+                  <label class="field__label" for="order-name">Имя <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="order-name" name="name" type="text" autocomplete="name" maxlength="80" placeholder="Как к вам обращаться" required>
+                  <p class="field__error" data-error-for="name" role="alert" hidden></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="order-phone">Телефон <span class="req" aria-hidden="true">*</span></label>
+                  <input class="input" id="order-phone" name="phone" type="tel" autocomplete="tel" data-phone placeholder="+7 (___) ___-__-__" required>
+                  <p class="field__error" data-error-for="phone" role="alert" hidden></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="order-car">Автомобиль <span class="opt">— необязательно</span></label>
+                  <input class="input" id="order-car" name="car" type="text" maxlength="120" placeholder="Марка, модель и год">
+                  <p class="field__error" data-error-for="car" role="alert" hidden></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="order-vin">VIN <span class="opt">— необязательно</span></label>
+                  <input class="input" id="order-vin" name="vin" type="text" maxlength="20" autocapitalize="characters" spellcheck="false" placeholder="Для точного подбора запчастей">
+                  <p class="field__hint">Если не знаете VIN — ничего страшного, подберём по марке и модели.</p>
+                  <p class="field__error" data-error-for="vin" role="alert" hidden></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="order-contact">Как удобнее связаться</label>
+                  <select class="select" id="order-contact" name="contact">
+                    <option value="Позвонить">Позвонить</option>
+                    <option value="WhatsApp">WhatsApp</option>
+                    <option value="Telegram">Telegram</option>
+                    <option value="Не важно">Не важно</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="order-comment">Комментарий <span class="opt">— необязательно</span></label>
+                  <textarea class="textarea" id="order-comment" name="comment" maxlength="1000" placeholder="Когда удобно приехать, что беспокоит, пожелания по запчастям"></textarea>
+                  <p class="field__error" data-error-for="comment" role="alert" hidden></p>
+                </div>
+                <div>
+                  <label class="checkbox">
+                    <input type="checkbox" name="consent" required>
+                    <span>Согласен на обработку персональных данных, чтобы со мной связались по этому заказу.</span>
+                  </label>
+                  <p class="field__error" data-error-for="consent" role="alert" hidden style="margin-top:6px"></p>
+                </div>
+                <div class="form__foot">
+                  <button class="btn btn--primary btn--lg btn--block" type="submit" data-order-submit><span class="ico" data-icon="send"></span>Отправить заказ</button>
+                  <p class="form__note" data-delivery-note>Заказ уйдёт мастеру. Обычно перезваниваем в течение рабочего дня.</p>
+                </div>
+              </div>
+            </form>
+          </aside>
+        </div>
+
+        <!-- Результат отправки -->
+        <div class="form-card order-success" data-order-success hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="index.html" aria-label="Премио — на главную">
+            <span class="logo__mark" aria-hidden="true">П</span>
+            <span class="logo__text"><span class="logo__name">ПРЕМИО</span><span class="logo__sub">автотехцентр · запчасти · мойка</span></span>
+          </a>
+          <p>Автотехцентр, магазин автозапчастей и автомойка на Перовской улице в Москве. Ремонт, обслуживание и уход за автомобилем — в одном месте.</p>
+          <a class="footer-rating" href="https://yandex.ru/maps/-/CXduYAPN" target="_blank" rel="noopener"><span class="ico" data-icon="star"></span>4,3 на Яндекс Картах · 708 оценок</a>
+        </div>
+        <div>
+          <h2 class="footer-title">Разделы</h2>
+          <ul class="footer-list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="prices.html">Услуги и товары</a></li>
+            <li><a href="booking.html">Запись на осмотр</a></li>
+            <li><a href="cart.html">Корзина</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-title">Контакты</h2>
+          <ul class="footer-list">
+            <li><span class="ico" data-icon="pin"></span><span>Москва, Перовская ул., 68Б, 1 этаж</span></li>
+            <li><span class="ico" data-icon="clock"></span><span>Ежедневно, 09:00–20:00</span></li>
+            <li><span class="ico" data-icon="phone"></span><a href="tel:+79262163429">+7 (926) 216-34-29</a></li>
+            <li><span class="ico" data-icon="chat"></span><a href="https://wa.me/79262163429" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><span class="ico" data-icon="send"></span><a href="https://t.me/+79262163429" target="_blank" rel="noopener">Telegram</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-title">Условия</h2>
+          <ul class="footer-list">
+            <li><span class="ico" data-icon="check"></span><span>Оригинал и аналоги под заказ</span></li>
+            <li><span class="ico" data-icon="check"></span><span>Оплата: наличные, карта, перевод</span></li>
+            <li><span class="ico" data-icon="check"></span><span>Цены на сайте — ориентировочные</span></li>
+            <li><span class="ico" data-icon="check"></span><span>Итоговую сумму согласуем до начала работ</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Автотехцентр «Премио», Перовская ул., 68Б</span>
+        <span>Цены на сайте ориентировочные и не являются публичной офертой. Отзывы и фото — с Яндекс Карт.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toasts" data-toasts aria-live="polite" aria-atomic="false"></div>
+
+  <script src="/api/catalog.js"></script>
+<script src="assets/js/data.js"></script>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/icons.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/cart.js"></script>
+</body>
+</html>
